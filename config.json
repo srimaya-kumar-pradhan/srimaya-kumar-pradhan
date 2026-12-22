@@ -1,0 +1,18 @@
+{
+  "username": "srimaya-kumar-pradhan",
+  "name": "Srimaya Kumar Pradhan",
+  "wordmark": "SRIMAYA",
+  "role": "AI/ML Engineer • Researcher",
+  "location": "Gunupur, Odisha, India",
+  "status": "Exploring AI, scientific ML & privacy-preserving intelligence.",
+  "website": "",
+  "photo": "assets/profile-source.png",
+  "skills": [
+    "Python",
+    "Machine Learning",
+    "Deep Learning",
+    "PyTorch",
+    "Scientific ML",
+    "Federated AI"
+  ]
+}
